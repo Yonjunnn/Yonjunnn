@@ -1,5 +1,5 @@
 <h1 align="center">Hi Saya Yuan Eka Pratama</h1>
-<h3 align="center">Suami Asli Minji dari Pekalongan</h3>
+<h3 align="center">Programmer php dan game developer</h3>
 
 <p align="center">
   <a href="https://github.com/Yonjunnn/">
