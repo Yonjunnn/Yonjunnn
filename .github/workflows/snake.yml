@@ -3,7 +3,7 @@ name: Generate Snake Animation
 on:
   schedule:
     - cron: "0 0 * * *"   # otomatis tiap hari jam 00:00 UTC
-  workflow_dispatch:       # bisa dijalankan manual
+  workflow_dispatch:       # dijalankan manual
   push:
     branches:
       - main
