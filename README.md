@@ -125,6 +125,9 @@ Saya suka membangun hal-hal digital, dari website sampai game, lalu mempercantik
   <a href="https://www.instagram.com/geuufy/">
     <img src="https://img.shields.io/badge/Instagram-38BDF8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
+  <a href="https://www.linkedin.com/in/yuan-eka-pratama-5b927443b/">
+    <img src="https://img.shields.io/badge/LinkedIn-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </div>
 
 <br/>
