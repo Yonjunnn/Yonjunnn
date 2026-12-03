@@ -1,5 +1,4 @@
 <!-- ===================== HEADER ===================== -->
-<!-- Ganti warna gradasi di color=0:HEX,100:HEX -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:38bdf8&height=230&section=header&text=Yuan%20Eka%20Pratama&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Game%20Developer%20%7C%20Graphic%20Designer&descAlignY=58&descSize=17" alt="Header Yuan Eka Pratama" width="100%"/>
 </div>
@@ -36,37 +35,43 @@ Saya suka membangun hal-hal digital, dari website sampai game, lalu mempercantik
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <div align="center">
-
-<!-- Web & Backend -->
-<b>Web & Backend</b><br/>
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,firebase&theme=dark" alt="PHP, Laravel, MySQL, Firebase"/>
-<br/><br/>
-
-<!-- Frontend & UI -->
-<b>Frontend & UI</b><br/>
-<img src="https://skillicons.dev/icons?i=js,bootstrap,tailwind,vue,react&theme=dark" alt="JavaScript, Bootstrap, Tailwind CSS, Vue.js, React"/>
-<br/><br/>
-
-<!-- Mobile & Bahasa -->
-<b>Mobile & Language</b><br/>
-<img src="https://skillicons.dev/icons?i=flutter,java&theme=dark" alt="Flutter, Java"/>
-<br/><br/>
-
-<!-- Desain -->
-<b>Desain</b><br/>
-<img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma"/>
-<br/><br/>
-
-<!-- Game Dev (skillicons tidak punya ikon Construct, jadi pakai badge) -->
-<b>Game Dev</b><br/>
-<img src="https://img.shields.io/badge/Construct%202-8B5CF6?style=for-the-badge&logo=construct3&logoColor=white" alt="Construct 2"/>
-<img src="https://img.shields.io/badge/Construct%203-38BDF8?style=for-the-badge&logo=construct3&logoColor=white" alt="Construct 3"/>
-<br/><br/>
-
-<!-- Tools -->
-<b>Tools</b><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code"/>
-
+<table>
+  <tr>
+    <!-- Web & Backend -->
+    <td align="center" valign="top">
+      <b>🌐 Web & Backend</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=php,laravel,mysql,firebase&theme=dark&perline=4" alt="PHP, Laravel, MySQL, Firebase"/>
+    </td>
+    <!-- Frontend & UI -->
+    <td align="center" valign="top">
+      <b>🎨 Frontend & UI</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=js,bootstrap,tailwind,vue,react&theme=dark&perline=5" alt="JavaScript, Bootstrap, Tailwind CSS, Vue.js, React"/>
+    </td>
+    <!-- Mobile & Language -->
+    <td align="center" valign="top">
+      <b>📱 Mobile & Language</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=flutter,java&theme=dark&perline=2" alt="Flutter, Java"/>
+    </td>
+  </tr>
+  <tr>
+    <!-- Desain -->
+    <td align="center" valign="top">
+      <b>✏️ Desain</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma"/>
+    </td>
+    <!-- Game Dev -->
+    <td align="center" valign="top">
+      <b>🎮 Game Dev</b><br/><br/>
+      <img src="https://img.shields.io/badge/Construct%202-8B5CF6?style=for-the-badge&logo=construct3&logoColor=white" alt="Construct 2"/><br/>
+      <img src="https://img.shields.io/badge/Construct%203-38BDF8?style=for-the-badge&logo=construct3&logoColor=white" alt="Construct 3"/>
+    </td>
+    <!-- Tools -->
+    <td align="center" valign="top">
+      <b>🧰 Tools</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=3" alt="Git, GitHub, VS Code"/>
+    </td>
+  </tr>
+</table>
 </div>
 
 <br/>
