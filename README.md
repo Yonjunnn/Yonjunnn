@@ -26,9 +26,9 @@ Saya suka membangun hal-hal digital, dari website sampai game, lalu mempercantik
 - 🌐 **Web Developer**: membuat aplikasi web dengan PHP, Laravel, dan MySQL
 - 🎮 **Game Developer**: membuat game 2D dengan Construct 2 dan Construct 3
 - 🎨 **Graphic Designer**: mendesain UI dan visual dengan Figma
-- 📚 Sedang belajar: `[ISI: misalnya Flutter / Vue.js / Tailwind]`
-- 🔨 Sedang mengerjakan: `[ISI: nama project kamu]`
-- ⚡ Fun fact: `[ISI: fun fact tentang kamu]`
+- 📚 Sedang belajar: Next.Js
+- 🔨 Sedang mengerjakan: Info Kost Mobile Application
+- ⚡ Fun fact: A fanboy who has Minji as my bias
 
 <br/>
 
@@ -48,7 +48,7 @@ Saya suka membangun hal-hal digital, dari website sampai game, lalu mempercantik
 <br/><br/>
 
 <!-- Mobile & Bahasa -->
-<b>Mobile & Bahasa</b><br/>
+<b>Mobile & Language</b><br/>
 <img src="https://skillicons.dev/icons?i=flutter,java&theme=dark" alt="Flutter, Java"/>
 <br/><br/>
 
@@ -71,60 +71,40 @@ Saya suka membangun hal-hal digital, dari website sampai game, lalu mempercantik
 
 <br/>
 
-<!-- ===================== GITHUB STATS ===================== -->
-<h2 align="center">📊 GitHub Stats</h2>
-
-<!-- Ganti theme=tokyonight dengan radical / dracula / synthwave jika mau -->
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Yonjunnn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=38BDF8&text_color=c9d1d9" alt="GitHub Stats Yonjunnn"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yonjunnn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" alt="Top Languages Yonjunnn"/>
-</div>
-
 <!-- ===================== STREAK STATS ===================== -->
+<h2 align="center">📊 GitHub Activity</h2>
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Yonjunnn&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA" alt="GitHub Streak Yonjunnn"/>
 </div>
 
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
+<!-- ===================== QUOTE ===================== -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yonjunnn&bg_color=0d1117&color=A78BFA&line=8B5CF6&point=38BDF8&area=true&area_color=8B5CF6&hide_border=true" alt="Contribution Graph Yonjunnn" width="100%"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote_color=A78BFA&author_color=38BDF8&bg_color=0d1117&border_color=0d1117" alt="Random Dev Quote"/>
 </div>
 
 <br/>
 
 <!-- ===================== FEATURED PROJECTS ===================== -->
-<!-- Ganti NAMA-REPO-WEB, NAMA-REPO-GAME, NAMA-REPO-DESAIN dengan nama repository kamu yang asli -->
+
 <h2 align="center">🚀 Featured Projects</h2>
 
 <table align="center">
   <tr>
-    <td align="center"><b>🌐 Web Project</b></td>
-    <td align="center"><b>🎮 Game Project</b></td>
-    <td align="center"><b>🎨 Design Project</b></td>
+    <td align="center" width="220"><b>🌐 Web Project</b></td>
+    <td align="center" width="220"><b>🎮 Game Project</b></td>
+    <td align="center" width="220"><b>🎨 Design Project</b></td>
   </tr>
   <tr>
-    <td>
-      <a href="https://github.com/Yonjunnn/NAMA-REPO-WEB">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Yonjunnn&repo=NAMA-REPO-WEB&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=38BDF8" alt="Web Project"/>
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/Yonjunnn/NAMA-REPO-GAME">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Yonjunnn&repo=NAMA-REPO-GAME&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=38BDF8" alt="Game Project Construct"/>
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/Yonjunnn/NAMA-REPO-DESAIN">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Yonjunnn&repo=NAMA-REPO-DESAIN&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=38BDF8" alt="Design Project"/>
-      </a>
-    </td>
+    <td align="center">🚧 Coming Soon</td>
+    <td align="center">🚧 Coming Soon</td>
+    <td align="center">🚧 Coming Soon</td>
   </tr>
 </table>
 
 <br/>
 
 <!-- ===================== SNAKE ANIMATION ===================== -->
-<!-- Muncul setelah workflow snake.yml dijalankan (lihat langkah pemasangan) -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yonjunnn/Yonjunnn/output/github-snake-dark.svg"/>
@@ -145,7 +125,6 @@ Saya suka membangun hal-hal digital, dari website sampai game, lalu mempercantik
   <a href="https://www.instagram.com/geuufy/">
     <img src="https://img.shields.io/badge/Instagram-38BDF8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  
 </div>
 
 <br/>
