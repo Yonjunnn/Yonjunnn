@@ -24,7 +24,7 @@ Saya suka membuat website, mobile apps, dan game, lalu mempercantiknya lewat des
 
 - 🌐 **Web Developer**: membuat aplikasi web dengan PHP, Laravel, dan MySQL
 - 🎮 **Game Developer**: membuat game 2D dengan Construct 2 dan Construct 3
-- 🎨 **Graphic Designer**: mendesain UI dan visual dengan Figma
+- 🎨 **Graphic Designer**: mendesain UI/UX dan visual dengan Figma
 - 📚 Sedang belajar: Next.Js
 - 🔨 Sedang mengerjakan: Info Kost Mobile Application
 - ⚡ Fun fact: A fanboy who has Minji as my bias
