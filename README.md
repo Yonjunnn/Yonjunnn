@@ -18,7 +18,7 @@
 <div align="center">
 
 Halo! Saya **Yuan Eka Pratama** 👋
-Saya suka membangun hal-hal digital, dari website sampai game, lalu mempercantiknya lewat desain.
+Saya suka membuat website, mobile apps, dan game, lalu mempercantiknya lewat desain.
 
 </div>
 
