@@ -15,13 +15,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Update file tanggal
-        run: echo "Last updated - $(date -u +'%Y-%m-%d %H:%M UTC')" > last-updated.txt
-
-      - name: Commit dan push
+      - name: Commit kosong dan push
         run: |
           git config user.name "Yonjunnn"
-          git config user.email "171275324+Yonjunnn@users.noreply.github.com"
-          git add last-updated.txt
-          git commit -m "chore: daily update" || exit 0
+          git config user.email "ID+Yonjunnn@users.noreply.github.com"
+          git commit --allow-empty -m "chore: daily update"
           git push
