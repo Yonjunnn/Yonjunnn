@@ -1,0 +1,27 @@
+name: Daily Commit
+
+on:
+  schedule:
+    - cron: "0 1 * * *"   # tiap hari jam 01:00 UTC (08:00 WIB)
+  workflow_dispatch:       # bisa dijalankan manual
+
+permissions:
+  contents: write
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Update file tanggal
+        run: echo "Last updated - $(date -u +'%Y-%m-%d %H:%M UTC')" > last-updated.txt
+
+      - name: Commit dan push
+        run: |
+          git config user.name "Yonjunnn"
+          git config user.email "ID+Yonjunnn@users.noreply.github.com"
+          git add last-updated.txt
+          git commit -m "chore: daily update" || exit 0
+          git push
