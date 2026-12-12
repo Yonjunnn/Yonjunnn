@@ -17,8 +17,7 @@
 
 <div align="center">
 
-Halo! Saya **Yuan Eka Pratama** 👋
-Saya suka membuat website, mobile apps, dan game, lalu mempercantiknya lewat desain.
+Halo! Saya **Yuan Eka Pratama** .
 
 </div>
 
