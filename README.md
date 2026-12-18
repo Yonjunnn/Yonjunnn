@@ -13,7 +13,7 @@
 <br/>
 
 <!-- ===================== ABOUT ME ===================== -->
-<h2 align="center">👾 Tentang Saya</h2>
+<h2 align="center">👾 About Me</h2>
 
 <div align="center">
 
@@ -21,62 +21,30 @@ Halo! Saya **Yuan Eka Pratama** .
 
 </div>
 
-- 🌐 **Web Developer**: membuat aplikasi web dengan PHP, Laravel, dan MySQL
-- 🎮 **Game Developer**: membuat game 2D dengan Construct 2 dan Construct 3
-- 🎨 **Graphic Designer**: mendesain UI/UX dan visual dengan Figma
-- 📚 Sedang belajar: Next.Js
+- 🌐 **Web Developer**: Web Developer dengan PHP, Laravel, dan MySQL
+- 🎮 **Game Developer**: Game Dev 2D dengan Construct 2 dan Construct 3
+- 🎨 **Graphic Designer**: Graphic Designer UI/UX dan visual dengan Figma
 - 🔨 Sedang mengerjakan: Info Kost Mobile Application
-- ⚡ Fun fact: A fanboy who has Minji as my bias
 
 <br/>
 
 <!-- ===================== TECH STACK ===================== -->
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
-<table>
-  <tr>
-    <!-- Web & Backend -->
-    <td align="center" valign="top">
-      <b>🌐 Web & Backend</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=php,laravel,mysql,firebase&theme=dark&perline=4" alt="PHP, Laravel, MySQL, Firebase"/>
-    </td>
-    <!-- Frontend & UI -->
-    <td align="center" valign="top">
-      <b>🎨 Frontend & UI</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=js,bootstrap,tailwind,vue,react&theme=dark&perline=5" alt="JavaScript, Bootstrap, Tailwind CSS, Vue.js, React"/>
-    </td>
-    <!-- Mobile & Language -->
-    <td align="center" valign="top">
-      <b>📱 Mobile & Language</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=flutter,java&theme=dark&perline=2" alt="Flutter, Java"/>
-    </td>
-  </tr>
-  <tr>
-    <!-- Desain -->
-    <td align="center" valign="top">
-      <b>✏️ Desain</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma"/>
-    </td>
-    <!-- Game Dev -->
-    <td align="center" valign="top">
-      <b>🎮 Game Dev</b><br/><br/>
-      <img src="https://img.shields.io/badge/Construct%202-8B5CF6?style=for-the-badge&logo=construct3&logoColor=white" alt="Construct 2"/><br/>
-      <img src="https://img.shields.io/badge/Construct%203-38BDF8?style=for-the-badge&logo=construct3&logoColor=white" alt="Construct 3"/>
-    </td>
-    <!-- Tools -->
-    <td align="center" valign="top">
-      <b>🧰 Tools</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=3" alt="Git, GitHub, VS Code"/>
-    </td>
-  </tr>
-</table>
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,firebase,js,bootstrap,tailwind,vue&theme=dark&perline=8" alt="PHP, Laravel, MySQL, Firebase, JavaScript, Bootstrap, Tailwind CSS, Vue.js"/>
+  <br>
+  <img src="https://skillicons.dev/icons?i=react,flutter,java,figma,git,github,vscode&theme=dark&perline=7" alt="React, Flutter, Java, Figma, Git, GitHub, VS Code"/>
+  <br><br>
+  <!-- Logo Construct 2 & 3 (file: img/construct.png) -->
+  <img src="https://raw.githubusercontent.com/Yonjunnn/Yonjunnn/main/img/construct.png" alt="Construct 2 dan Construct 3" width="48" height="48"/>
+  <br>
 </div>
 
 <br/>
 
 <!-- ===================== STREAK STATS ===================== -->
-<h2 align="center">📊 GitHub Activity</h2>
+<h2 align="center">GitHub Activity</h2>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Yonjunnn&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA" alt="GitHub Streak Yonjunnn"/>
@@ -88,23 +56,6 @@ Halo! Saya **Yuan Eka Pratama** .
 </div>
 
 <br/>
-
-<!-- ===================== FEATURED PROJECTS ===================== -->
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table align="center">
-  <tr>
-    <td align="center" width="220"><b>🌐 Web Project</b></td>
-    <td align="center" width="220"><b>🎮 Game Project</b></td>
-    <td align="center" width="220"><b>🎨 Design Project</b></td>
-  </tr>
-  <tr>
-    <td align="center">🚧 Coming Soon</td>
-    <td align="center">🚧 Coming Soon</td>
-    <td align="center">🚧 Coming Soon</td>
-  </tr>
-</table>
 
 <br/>
 
